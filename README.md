@@ -6,6 +6,7 @@
 
   ![Counter](https://komarev.com/ghpvc/?username=N3tup&color=blue)
   ![GitHub User's stars](https://img.shields.io/github/stars/N3tup?affiliations=OWNER%2CCOLLABORATOR&label=Github%20stars)
+  https://www.google.com/
 
 </div>
 <br>
